@@ -1,5 +1,7 @@
 # Netra: Digital Eye for Image Processing
 
+[Bahasa Indonesia](README_ID.md)
+
 [![PyPI version](https://img.shields.io/pypi/v/netra.svg)](https://pypi.org/project/netra/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
