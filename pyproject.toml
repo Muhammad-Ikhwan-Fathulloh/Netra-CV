@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netra"
+version = "0.1.0"
+authors = [
+  { name="Netra Contributors", email="muhammadikhwanfathulloh17@gmail.com" },
+]
+description = "Netra: Mata Digital untuk Pemrosesan Citra Nusantara"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Image Processing",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "opencv-python>=4.5.0",
+    "numpy>=1.19.0",
+    "pillow>=8.0.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+include-package-data = true
+
+[project.urls]
+"Homepage" = "https://github.com/Muhammad-Ikhwan-Fathulloh/Netra-CV"
+"Bug Tracker" = "https://github.com/Muhammad-Ikhwan-Fathulloh/Netra-CV/issues"
+
+[project.scripts]
+netra = "netra.scripts.cli:main"
