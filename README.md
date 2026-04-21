@@ -26,7 +26,7 @@
 Ensure you have **Python 3.8 or newer**.
 
 ```bash
-pip install netra
+pip install netra-cv
 ```
 
 For installation from source (development version):

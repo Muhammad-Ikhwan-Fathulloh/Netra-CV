@@ -26,7 +26,7 @@
 Pastikan Anda memiliki **Python 3.8 atau lebih baru**.
 
 ```bash
-pip install netra
+pip install netra-cv
 ```
 
 Untuk instalasi dari source code (versi pengembangan):
